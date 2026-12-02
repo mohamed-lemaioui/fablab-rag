@@ -1,0 +1,11 @@
+[Unit]
+Description=Refresh the local documentation index every 30 minutes
+
+[Timer]
+OnCalendar=*:0/30
+RandomizedDelaySec=2m
+Persistent=true
+Unit=fablab-rag-sync.service
+
+[Install]
+WantedBy=timers.target

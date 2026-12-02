@@ -1,0 +1,23 @@
+[project]
+name = "fablab-rag"
+version = "0.1.0"
+description = "Local hybrid RAG assistant for FabLab internal infrastructure documentation."
+requires-python = ">=3.11"
+dependencies = [
+    "rich",
+    "requests",
+    "httpx",
+    "sqlite-vec",
+    "fastembed",
+    "onnxruntime",
+]
+
+[project.scripts]
+fablab-rag = "rag.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["rag"]

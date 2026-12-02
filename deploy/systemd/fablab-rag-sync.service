@@ -1,0 +1,18 @@
+[Unit]
+Description=Local RAG documentation sync and incremental indexing
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=fablab-rag
+Group=fablab-rag
+WorkingDirectory=/opt/fablab-rag
+ExecStart=/opt/fablab-rag/.venv/bin/fablab-rag sync --config /etc/fablab-rag/config.toml
+TimeoutStartSec=900
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/fablab-rag

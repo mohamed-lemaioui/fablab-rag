@@ -1,0 +1,7 @@
+# Direct dependencies observed in the deployed Python 3.13 environment.
+fastembed==0.9.1
+httpx==0.29.0
+onnxruntime==1.32.0
+requests==2.34.2
+rich==15.0.0
+sqlite-vec==0.1.9
